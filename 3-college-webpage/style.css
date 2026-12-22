@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7fb;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.site-header {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 24px 16px;
+  text-align: center;
+  border-bottom: 4px solid #1e3a8a;
+}
+
+.site-header h1 {
+  margin: 0 0 14px 0;
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: 0.5px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 6px;
+  background-color: #2563eb;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.2s ease;
+}
+
+.navbar a:hover {
+  background-color: #ffffff;
+  color: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+main {
+  max-width: 960px;
+  margin: 30px auto;
+  padding: 0 16px;
+}
+
+.welcome-section {
+  background-color: #ffffff;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 24px;
+  margin-bottom: 28px;
+}
+
+.welcome-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1e3a8a;
+  margin-top: 0;
+}
+
+.courses-section h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #1e3a8a;
+  margin-bottom: 16px;
+}
+
+.course-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.course-box {
+  flex: 1 1 250px;
+  background-color: #eff6ff;
+  border: 2px solid #93c5fd;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.course-box h3 {
+  margin-top: 0;
+  color: #1d4ed8;
+  font-family: "Trebuchet MS", sans-serif;
+}
+
+.site-footer {
+  background-color: #0f172a;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 16px;
+  margin-top: 40px;
+  border-top: 3px solid #1d4ed8;
+}

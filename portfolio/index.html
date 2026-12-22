@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <span class="logo">Jay Kumar Sahu</span>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <img src="profile.svg" alt="Profile Photo" class="profile-img" />
+      <div>
+        <h1>Hi, I'm Jay Kumar Sahu</h1>
+        <p class="subtitle">Web Development Student &amp; Aspiring Software Engineer</p>
+        <p>
+          I enjoy building clean, responsive, and accessible web applications using
+          HTML, CSS, and JavaScript.
+        </p>
+        <button type="button" id="welcomeBtn" class="btn">Say Hello</button>
+        <p id="welcomeMessage" class="greeting-text" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About Me</h2>
+      <p>
+        I am a dedicated Computer Science student who loves turning ideas into
+        working websites. I am currently learning front-end and back-end web
+        technologies and practicing through hands-on projects.
+      </p>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <ul class="timeline">
+        <li>
+          <strong>B.Tech in Computer Science</strong> — Rungta International Skills University
+          <span>(2026 – Present)</span>
+        </li>
+        <li>
+          <strong>Higher Secondary Education (Class XII)</strong> — DAV 
+          <span>(2025)</span>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag">CSS3</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Git &amp; GitHub</span>
+        <span class="skill-tag">VS Code</span>
+        <span class="skill-tag">Responsive Design</span>
+      </div>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-item">
+          <h3>Student Registration Form</h3>
+          <p>A structured HTML registration form with validation and a student records table.</p>
+        </article>
+        <article class="project-item">
+          <h3>College Webpage</h3>
+          <p>A styled campus webpage featuring a navigation bar and course cards.</p>
+        </article>
+        <article class="project-item">
+          <h3>Simple Calculator</h3>
+          <p>An interactive JavaScript calculator supporting basic arithmetic operations.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: <a href="jay.kumar.sahu@rungta.org">jay.kumar.sahu@rungta.org</a></p>
+      <p>GitHub: <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com</a></p>
+      <p>LinkedIn: <a href="https://www.linkedin.com">linked-in</a>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 Jay kumar sahu. Built for Web Development Practicals.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
